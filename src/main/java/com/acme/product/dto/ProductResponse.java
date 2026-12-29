@@ -9,6 +9,7 @@ public record ProductResponse(
         String sku,
         BigDecimal price,
         Integer quantity,
-        String imageUrl
+        String imageUrl,
+        String category
 ) {
 }

@@ -16,6 +16,7 @@ public class ProductMapper {
         product.setPrice(request.price());
         product.setQuantity(request.quantity());
         product.setImageUrl(request.imageUrl());
+        product.setCategory(request.category());
         return product;
     }
 
@@ -26,6 +27,7 @@ public class ProductMapper {
         product.setPrice(request.price());
         product.setQuantity(request.quantity());
         product.setImageUrl(request.imageUrl());
+        product.setCategory(request.category());
     }
 
     public ProductResponse toResponse(Product product) {
@@ -36,7 +38,8 @@ public class ProductMapper {
                 product.getSku(),
                 product.getPrice(),
                 product.getQuantity(),
-                product.getImageUrl()
+                product.getImageUrl(),
+                product.getCategory()
         );
     }
 }

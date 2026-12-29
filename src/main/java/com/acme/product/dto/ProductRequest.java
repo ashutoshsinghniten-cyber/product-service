@@ -14,6 +14,7 @@ public record ProductRequest(
         @NotBlank @Size(max = 50) String sku,
         @NotNull @DecimalMin("0.01") BigDecimal price,
         @NotNull @Min(0) Integer quantity,
-        @Size(max = 500) String imageUrl
+        @Size(max = 500) String imageUrl,
+        @Size(max = 100) String category
 ) {
 }
